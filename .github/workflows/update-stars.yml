@@ -1,0 +1,50 @@
+name: Update star counts
+
+on:
+  schedule:
+    # 每天 UTC 01:23（北京时间 09:23）自动更新
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/projects.json"
+      - "scripts/build.py"
+      - "scripts/README.template.md"
+      - "scripts/site.template.html"
+      - ".github/workflows/update-stars.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stars
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build README and site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/build.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/stars.json docs/index.html
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: 自动更新星标数据 [skip ci]"
+            git push
+          fi

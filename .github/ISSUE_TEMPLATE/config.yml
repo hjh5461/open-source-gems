@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 参与贡献指南
+    url: https://github.com/hjh5461/open-source-gems/blob/main/CONTRIBUTING.md
+    about: 添加或修改项目前请先阅读贡献指南
+  - name: 在线浏览清单
+    url: https://hjh5461.github.io/open-source-gems/
+    about: 打开可搜索、可筛选的在线页面

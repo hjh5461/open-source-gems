@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开源宝藏清单 · Open Source Gems</title>
+<meta name="description" content="一份中文精选的高星开源项目清单，收录 GitHub 上真正被万人收藏的宝藏项目。">
+<meta name="theme-color" content="#070a12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%9F%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #070a12;
+    --panel: rgba(255, 255, 255, .045);
+    --panel-strong: rgba(255, 255, 255, .07);
+    --border: rgba(255, 255, 255, .09);
+    --text: #e8ecf8;
+    --muted: #93a0bd;
+    --accent: #8b5cf6;
+    --accent-2: #22d3ee;
+    --star: #fbbf24;
+    --radius: 18px;
+    --max: 1180px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: var(--text);
+    background: var(--bg);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: -20% -10%;
+    z-index: -2;
+    background:
+      radial-gradient(620px 420px at 12% 8%, rgba(139, 92, 246, .22), transparent 62%),
+      radial-gradient(720px 520px at 88% 4%, rgba(34, 211, 238, .16), transparent 62%),
+      radial-gradient(820px 620px at 50% 105%, rgba(236, 72, 153, .10), transparent 65%);
+    filter: blur(18px);
+    pointer-events: none;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+    pointer-events: none;
+  }
+
+  a { color: inherit; }
+
+  .hero {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 92px 24px 42px;
+    text-align: center;
+  }
+
+  .kicker {
+    font-size: 12px;
+    letter-spacing: .38em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    opacity: .9;
+  }
+
+  h1 {
+    margin: 18px 0 16px;
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.08;
+    letter-spacing: -.02em;
+    background: linear-gradient(115deg, #ffffff 15%, #c4b5fd 48%, #67e8f9 85%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .subtitle {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .stat {
+    min-width: 128px;
+    padding: 14px 22px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--panel);
+    backdrop-filter: blur(12px);
+  }
+
+  .stat strong {
+    display: block;
+    font-size: 26px;
+    line-height: 1.2;
+    background: linear-gradient(120deg, #a78bfa, #67e8f9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .stat span {
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  .hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform .2s ease, border-color .2s ease, background .2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, .24);
+    background: var(--panel-strong);
+  }
+
+  .btn.primary {
+    border-color: transparent;
+    background: linear-gradient(120deg, #7c3aed, #06b6d4);
+    color: #fff;
+    box-shadow: 0 10px 34px rgba(124, 58, 237, .32);
+  }
+
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid var(--border);
+    background: rgba(7, 10, 18, .74);
+    backdrop-filter: blur(18px);
+  }
+
+  .toolbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 14px 24px;
+  }
+
+  .search {
+    position: relative;
+    flex: 1 1 280px;
+  }
+
+  .search::before {
+    content: "🔍";
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    font-size: 14px;
+    opacity: .7;
+    pointer-events: none;
+  }
+
+  .search input {
+    width: 100%;
+    padding: 12px 16px 12px 42px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    outline: none;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 14px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+  }
+
+  .search input::placeholder { color: #6f7c99; }
+
+  .search input:focus {
+    border-color: rgba(139, 92, 246, .62);
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, .15);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip-btn {
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: color .2s ease, border-color .2s ease, background .2s ease;
+  }
+
+  .chip-btn:hover {
+    color: var(--text);
+    border-color: rgba(255, 255, 255, .24);
+  }
+
+  .chip-btn.active {
+    border-color: transparent;
+    background: linear-gradient(120deg, rgba(124, 58, 237, .92), rgba(6, 182, 212, .85));
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(124, 58, 237, .28);
+  }
+
+  .count {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  main {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 38px 24px 88px;
+  }
+
+  .section {
+    margin-bottom: 54px;
+    scroll-margin-top: 116px;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .section-head h2 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: -.01em;
+  }
+
+  .section-head .num {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .tagline {
+    margin: 7px 0 20px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .025));
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+  }
+
+  .card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(420px 220px at 100% 0%, rgba(139, 92, 246, .14), transparent 70%);
+    opacity: 0;
+    transition: opacity .25s ease;
+    pointer-events: none;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(139, 92, 246, .46);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, .36);
+  }
+
+  .card:hover::after { opacity: 1; }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .repo {
+    color: #dbeafe;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    text-decoration: none;
+    word-break: break-word;
+  }
+
+  .repo:hover {
+    color: #a5b4fc;
+    text-decoration: underline;
+  }
+
+  .stars {
+    flex: none;
+    padding: 4px 9px;
+    border: 1px solid rgba(251, 191, 36, .22);
+    border-radius: 999px;
+    background: rgba(251, 191, 36, .08);
+    color: var(--star);
+    font-size: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .stars:hover { background: rgba(251, 191, 36, .16); }
+
+  .desc {
+    flex: 1;
+    margin: 0;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.65;
+  }
+
+  .card .chip {
+    align-self: flex-start;
+    padding: 3px 9px;
+    border: 1px solid rgba(139, 92, 246, .2);
+    border-radius: 999px;
+    background: rgba(139, 92, 246, .1);
+    color: #c4b5fd;
+    font-size: 11px;
+  }
+
+  .empty {
+    padding: 80px 20px;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  .empty-emoji {
+    margin-bottom: 12px;
+    font-size: 46px;
+  }
+
+  footer {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 34px 24px 54px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: center;
+  }
+
+  footer a {
+    color: #a5b4fc;
+    text-decoration: none;
+  }
+
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    .hero { padding-top: 64px; }
+    .toolbar-inner { padding: 12px 16px; }
+    .count { width: 100%; margin-left: 0; }
+    main { padding: 28px 16px 64px; }
+    .cards { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card, .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Open Source Gems</div>
+  <h1>🌟 开源宝藏清单</h1>
+  <p class="subtitle">一份中文精选的高星开源项目清单，收录 GitHub 上真正被万人收藏的宝藏项目。</p>
+  <div class="stats">
+    <div class="stat"><strong id="stat-projects">0</strong><span>个宝藏项目</span></div>
+    <div class="stat"><strong id="stat-stars">0</strong><span>合计星标</span></div>
+    <div class="stat"><strong id="stat-categories">0</strong><span>个分类</span></div>
+  </div>
+  <div class="hero-links">
+    <a class="btn primary" href="https://github.com/{{OWNER}}/open-source-gems" target="_blank" rel="noopener">⭐ GitHub 仓库</a>
+    <a class="btn" href="https://github.com/{{OWNER}}/open-source-gems/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">🤝 参与贡献</a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="search">
+      <input id="search" type="search" placeholder="搜索项目、描述或分类… 按 / 聚焦" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="chips" id="chips"></div>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main>
+  <div id="grid"></div>
+  <div class="empty" id="empty" hidden>
+    <div class="empty-emoji">🕵️</div>
+    <p>没有找到匹配的项目，换个关键词试试？</p>
+  </div>
+</main>
+
+<footer>
+  <p>数据更新于 <span id="updated">—</span> · 星标数为约数 · <a href="https://github.com/{{OWNER}}/open-source-gems/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></p>
+  <p>用 ❤️ 维护 · 欢迎提交 PR 补充更多宝藏项目</p>
+</footer>
+
+<script id="gems-data" type="application/json">
+__GEMS_DATA__
+</script>
+<script>
+(() => {
+  'use strict';
+
+  const DATA = JSON.parse(document.getElementById('gems-data').textContent);
+  const all = [];
+  for (const category of DATA.categories) {
+    for (const project of category.projects) {
+      all.push({
+        repo: project.repo,
+        desc: project.desc,
+        stars: project.stars,
+        category: category.name,
+        emoji: category.emoji,
+        catId: category.id
+      });
+    }
+  }
+
+  const fmt = (n) => n >= 10000
+    ? (n / 10000).toFixed(1) + ' 万'
+    : n >= 1000
+      ? (n / 1000).toFixed(1) + 'k'
+      : String(n);
+
+  const esc = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[ch]));
+
+  const $ = (id) => document.getElementById(id);
+  const grid = $('grid');
+  const empty = $('empty');
+  const countEl = $('count');
+  const searchEl = $('search');
+  const chipsEl = $('chips');
+  const state = { cat: 'all', q: '' };
+
+  $('stat-projects').textContent = DATA.totals.projects;
+  $('stat-stars').textContent = fmt(DATA.totals.stars);
+  $('stat-categories').textContent = DATA.totals.categories;
+  $('updated').textContent = DATA.updated;
+
+  const chipDefs = [{ id: 'all', emoji: '✨', name: '全部' }].concat(
+    DATA.categories.map((c) => ({ id: c.id, emoji: c.emoji, name: c.name }))
+  );
+
+  chipsEl.innerHTML = chipDefs.map((c) =>
+    `<button type="button" class="chip-btn${c.id === 'all' ? ' active' : ''}" data-cat="${esc(c.id)}">${c.emoji} ${esc(c.name)}</button>`
+  ).join('');
+
+  function card(project) {
+    const repo = esc(project.repo);
+    return `<article class="card">
+      <div class="card-top">
+        <a class="repo" href="https://github.com/${repo}" target="_blank" rel="noopener">${repo}</a>
+        <a class="stars" href="https://github.com/${repo}/stargazers" target="_blank" rel="noopener" title="${project.stars} stars">⭐ ${fmt(project.stars)}</a>
+      </div>
+      <p class="desc">${esc(project.desc)}</p>
+      <span class="chip">${project.emoji} ${esc(project.category)}</span>
+    </article>`;
+  }
+
+  function render() {
+    const query = state.q.trim().toLowerCase();
+    const matches = all.filter((project) => {
+      if (state.cat !== 'all' && project.catId !== state.cat) return false;
+      if (!query) return true;
+      return (project.repo + ' ' + project.desc + ' ' + project.category)
+        .toLowerCase()
+        .includes(query);
+    });
+
+    countEl.textContent = `显示 ${matches.length} / ${all.length} 个项目`;
+    grid.innerHTML = '';
+    empty.hidden = matches.length > 0;
+    if (!matches.length) return;
+
+    if (query) {
+      const section = document.createElement('section');
+      section.className = 'section';
+      const items = matches.slice().sort((a, b) => b.stars - a.stars);
+      section.innerHTML = `<div class="cards">${items.map(card).join('')}</div>`;
+      grid.appendChild(section);
+      return;
+    }
+
+    for (const category of DATA.categories) {
+      if (state.cat !== 'all' && category.id !== state.cat) continue;
+      const items = category.projects.slice().sort((a, b) => b.stars - a.stars);
+      const section = document.createElement('section');
+      section.className = 'section';
+      section.id = category.id;
+      section.innerHTML = `
+        <div class="section-head"><h2>${category.emoji} ${esc(category.name)}</h2><span class="num">${items.length} 个</span></div>
+        <p class="tagline">${esc(category.tagline)}</p>
+        <div class="cards">${items.map((project) => card({
+          ...project,
+          category: category.name,
+          emoji: category.emoji,
+          catId: category.id
+        })).join('')}</div>`;
+      grid.appendChild(section);
+    }
+  }
+
+  chipsEl.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-cat]');
+    if (!button) return;
+    state.cat = button.dataset.cat;
+    chipsEl.querySelectorAll('.chip-btn').forEach((item) => {
+      item.classList.toggle('active', item === button);
+    });
+    render();
+  });
+
+  searchEl.addEventListener('input', (event) => {
+    state.q = event.target.value;
+    render();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === '/' && document.activeElement !== searchEl) {
+      event.preventDefault();
+      searchEl.focus();
+      searchEl.select();
+    }
+    if (event.key === 'Escape' && document.activeElement === searchEl) {
+      searchEl.value = '';
+      state.q = '';
+      searchEl.blur();
+      render();
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

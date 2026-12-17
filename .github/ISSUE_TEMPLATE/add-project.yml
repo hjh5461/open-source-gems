@@ -1,0 +1,60 @@
+name: 推荐新项目
+description: 推荐一个值得收录的高星开源项目
+title: "[推荐] owner/repo"
+labels: ["项目推荐"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！提交前请先确认项目满足 [收录标准](https://github.com/hjh5461/open-source-gems/blob/main/CONTRIBUTING.md)。
+
+  - type: input
+    id: repo
+    attributes:
+      label: 项目地址
+      description: GitHub 仓库链接或 owner/repo
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: input
+    id: stars
+    attributes:
+      label: 大致星标数
+      placeholder: "例如：35k"
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议分类
+      options:
+        - 学习成长
+        - 清单宝库
+        - 实用资源
+        - AI 工具与提示词
+        - 前端与设计
+        - 后端与架构
+        - DevOps 与云原生
+        - 数据库与存储
+        - 开发工具
+        - 自托管与生活
+        - 网络安全
+        - 数据与可视化
+        - 建议新增分类
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话介绍
+      description: 用一句中文说明这个项目是做什么的
+      placeholder: 例如：从零手写数据库、Git、编译器，彻底搞懂技术原理
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由（可选）
+      description: 为什么它值得被更多人看到？
