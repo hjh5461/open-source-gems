@@ -14,7 +14,7 @@
 
 📊 **124** 个宝藏项目 · ⭐ 合计 **1,495 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-17** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-18** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -116,7 +116,7 @@
 | --- | ---: | --- |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 39.6 万 | 跨平台的个人 AI 助手 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 21.4 万 | 带 AI 能力的工作流自动化平台 |
-| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.0 万 | 一条命令在本地运行开源大模型 |
+| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.1 万 | 一条命令在本地运行开源大模型 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 18.9 万 | 自动完成任务的自主 AI Agent 先驱 |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 18.0 万 | 社区驱动的 AI 提示词分享平台 |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.0 万 | 最流行的开源大模型与深度学习库 |
@@ -164,10 +164,10 @@
 | --- | ---: | --- |
 | [golang/go](https://github.com/golang/go) | ⭐ 13.8 万 | Go 语言官方仓库 |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 12.2 万 | Rust 语言官方仓库 |
-| [fastapi/fastapi](https://github.com/fastapi/fastapi) | ⭐ 10.5 万 | 高性能、易上手的 Python API 框架 |
+| [fastapi/fastapi](https://github.com/fastapi/fastapi) | ⭐ 10.6 万 | 高性能、易上手的 Python API 框架 |
 | [django/django](https://github.com/django/django) | ⭐ 9.0 万 | Python 全家桶式 Web 框架 |
 | [gin-gonic/gin](https://github.com/gin-gonic/gin) | ⭐ 9.0 万 | 高性能 Go Web 框架 |
-| [laravel/laravel](https://github.com/laravel/laravel) | ⭐ 8.5 万 | PHP 生态最受欢迎的 Web 框架 |
+| [laravel/laravel](https://github.com/laravel/laravel) | ⭐ 8.6 万 | PHP 生态最受欢迎的 Web 框架 |
 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | ⭐ 8.2 万 | Java 生态最流行的企业级开发框架 |
 | [nestjs/nest](https://github.com/nestjs/nest) | ⭐ 7.7 万 | 渐进式 Node.js 服务端框架 |
 | [expressjs/express](https://github.com/expressjs/express) | ⭐ 7.0 万 | 经典的 Node.js Web 框架 |
@@ -194,7 +194,7 @@
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 6.8 万 | 云原生监控与告警系统 |
 | [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 6.6 万 | 云原生反向代理与负载均衡器 |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 6.0 万 | 轻量级自托管 Git 服务 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | ⭐ 5.0 万 | 基础设施即代码工具 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | ⭐ 5.1 万 | 基础设施即代码工具 |
 | [docker/compose](https://github.com/docker/compose) | ⭐ 3.9 万 | 用 YAML 定义和运行多容器应用 |
 | [portainer/portainer](https://github.com/portainer/portainer) | ⭐ 3.9 万 | 可视化管理 Docker 与 Kubernetes |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | ⭐ 2.7 万 | 老牌持续集成与交付服务器 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-17。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-18。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
