@@ -14,7 +14,7 @@
 
 📊 **124** 个宝藏项目 · ⭐ 合计 **1,496 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-19** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-20** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -75,7 +75,7 @@
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 34.8 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.1 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.7 万 | 运维手册、速查表、命令行技巧合集 |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.0 万 | Go 语言框架与工具精选 |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.1 万 | Go 语言框架与工具精选 |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.3 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.1 万 | macOS 精品软件与工具精选 |
 | [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | ⭐ 9.3 万 | 适合新手参与贡献的开源项目清单 |
@@ -96,7 +96,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.5 万 | 免费公共 API 大全，找接口必备 |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.6 万 | 免费公共 API 大全，找接口必备 |
 | [github/gitignore](https://github.com/github/gitignore) | ⭐ 17.7 万 | GitHub 官方的各语言 .gitignore 模板合集 |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ⭐ 14.6 万 | 面向开发者的免费额度服务清单 |
 | [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | ⭐ 6.8 万 | 开发者常用的设计资源、UI 素材与工具合集 |
@@ -122,7 +122,7 @@
 | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.0 万 | 最流行的开源大模型与深度学习库 |
 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 16.5 万 | 经典的 Stable Diffusion Web 界面 |
 | [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 16.3 万 | 开源 LLM 应用开发与 Agent 平台 |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 16.1 万 | 功能丰富的自托管 AI 对话界面 |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 16.2 万 | 功能丰富的自托管 AI 对话界面 |
 | [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) | ⭐ 15.2 万 | 节点式的 Stable Diffusion 图像生成界面 |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 15.1 万 | 构建 LLM 应用与 Agent 的开发框架 |
 | [hiyouga/LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) | ⭐ 7.7 万 | 一站式大模型微调框架 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-19。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-20。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
