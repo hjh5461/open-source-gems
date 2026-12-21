@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-7c3aed?style=for-the-badge&logo=github)](https://hjh5461.github.io/open-source-gems/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/open-source-gems?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/open-source-gems/commits/main)
 
-📊 **124** 个宝藏项目 · ⭐ 合计 **1,496 万** 星 · 🗂️ **12** 个分类
+📊 **124** 个宝藏项目 · ⭐ 合计 **1,497 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-20** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-21** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -71,10 +71,10 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.5 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.6 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 34.8 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.1 万 | Python 框架、库、工具大全 |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.7 万 | 运维手册、速查表、命令行技巧合集 |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.8 万 | 运维手册、速查表、命令行技巧合集 |
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.1 万 | Go 语言框架与工具精选 |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.3 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.1 万 | macOS 精品软件与工具精选 |
@@ -114,7 +114,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 39.6 万 | 跨平台的个人 AI 助手 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 39.7 万 | 跨平台的个人 AI 助手 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 21.5 万 | 带 AI 能力的工作流自动化平台 |
 | [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.1 万 | 一条命令在本地运行开源大模型 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 18.9 万 | 自动完成任务的自主 AI Agent 先驱 |
@@ -239,7 +239,7 @@
 | [microsoft/vscode](https://github.com/microsoft/vscode) | ⭐ 19.5 万 | 最受欢迎的开源代码编辑器 |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ⭐ 19.1 万 | 管理 Zsh 配置的社区框架 |
 | [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 10.6 万 | 现代化的 Windows 终端 |
-| [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.4 万 | 现代化、可扩展的 Vim 编辑器 |
+| [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.5 万 | 现代化、可扩展的 Vim 编辑器 |
 | [junegunn/fzf](https://github.com/junegunn/fzf) | ⭐ 8.5 万 | 命令行模糊查找神器 |
 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | ⭐ 7.1 万 | 极速递归文本搜索工具 |
 | [git/git](https://github.com/git/git) | ⭐ 6.5 万 | Git 官方仓库 |
@@ -261,7 +261,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.2 万 | 自托管的照片与视频管理服务 |
+| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.3 万 | 自托管的照片与视频管理服务 |
 | [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 11.6 万 | 开源的 Firebase 替代方案 |
 | [home-assistant/core](https://github.com/home-assistant/core) | ⭐ 9.3 万 | 开源智能家居自动化平台 |
 | [usememos/memos](https://github.com/usememos/memos) | ⭐ 6.5 万 | 轻量级自托管笔记服务 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-20。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-21。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
