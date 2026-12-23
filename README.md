@@ -14,7 +14,7 @@
 
 📊 **124** 个宝藏项目 · ⭐ 合计 **1,498 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-22** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-23** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -47,8 +47,8 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.0 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.0 万 | 免费学编程的完整互动课程平台 |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.1 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.1 万 | 免费学编程的完整互动课程平台 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 40.4 万 | 免费编程电子书大全，涵盖多种语言 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.1 万 | 系统设计入门与面试宝典 |
 | [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | ⭐ 37.4 万 | 覆盖前端、后端、DevOps 的开发者成长路线图 |
@@ -76,8 +76,8 @@
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.2 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.8 万 | 运维手册、速查表、命令行技巧合集 |
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.1 万 | Go 语言框架与工具精选 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.4 万 | 各知名品牌设计系统 DESIGN.md 合集 |
-| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.1 万 | macOS 精品软件与工具精选 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.5 万 | 各知名品牌设计系统 DESIGN.md 合集 |
+| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.2 万 | macOS 精品软件与工具精选 |
 | [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | ⭐ 9.3 万 | 适合新手参与贡献的开源项目清单 |
 | [enaqx/awesome-react](https://github.com/enaqx/awesome-react) | ⭐ 7.6 万 | React 生态的库、工具与学习资源精选 |
 | [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | ⭐ 6.8 万 | Node.js 生态的精选包与资源清单 |
@@ -123,7 +123,7 @@
 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 16.5 万 | 经典的 Stable Diffusion Web 界面 |
 | [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 16.4 万 | 开源 LLM 应用开发与 Agent 平台 |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 16.2 万 | 功能丰富的自托管 AI 对话界面 |
-| [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) | ⭐ 15.2 万 | 节点式的 Stable Diffusion 图像生成界面 |
+| [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) | ⭐ 15.3 万 | 节点式的 Stable Diffusion 图像生成界面 |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 15.1 万 | 构建 LLM 应用与 Agent 的开发框架 |
 | [hiyouga/LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) | ⭐ 7.7 万 | 一站式大模型微调框架 |
 
@@ -191,7 +191,7 @@
 | [grafana/grafana](https://github.com/grafana/grafana) | ⭐ 7.9 万 | 可观测性数据可视化平台 |
 | [moby/moby](https://github.com/moby/moby) | ⭐ 7.2 万 | Docker 引擎的开源核心 |
 | [ansible/ansible](https://github.com/ansible/ansible) | ⭐ 7.2 万 | 自动化配置管理与应用部署 |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 6.8 万 | 云原生监控与告警系统 |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 6.9 万 | 云原生监控与告警系统 |
 | [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 6.6 万 | 云原生反向代理与负载均衡器 |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 6.0 万 | 轻量级自托管 Git 服务 |
 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | ⭐ 5.1 万 | 基础设施即代码工具 |
@@ -237,7 +237,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | ⭐ 19.5 万 | 最受欢迎的开源代码编辑器 |
-| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ⭐ 19.1 万 | 管理 Zsh 配置的社区框架 |
+| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ⭐ 19.2 万 | 管理 Zsh 配置的社区框架 |
 | [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 10.6 万 | 现代化的 Windows 终端 |
 | [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.5 万 | 现代化、可扩展的 Vim 编辑器 |
 | [junegunn/fzf](https://github.com/junegunn/fzf) | ⭐ 8.5 万 | 命令行模糊查找神器 |
@@ -261,7 +261,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.3 万 | 自托管的照片与视频管理服务 |
+| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.4 万 | 自托管的照片与视频管理服务 |
 | [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 11.6 万 | 开源的 Firebase 替代方案 |
 | [home-assistant/core](https://github.com/home-assistant/core) | ⭐ 9.3 万 | 开源智能家居自动化平台 |
 | [usememos/memos](https://github.com/usememos/memos) | ⭐ 6.5 万 | 轻量级自托管笔记服务 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-22。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-23。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
