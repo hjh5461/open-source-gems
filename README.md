@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-7c3aed?style=for-the-badge&logo=github)](https://hjh5461.github.io/open-source-gems/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/open-source-gems?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/open-source-gems/commits/main)
 
-📊 **124** 个宝藏项目 · ⭐ 合计 **1,498 万** 星 · 🗂️ **12** 个分类
+📊 **124** 个宝藏项目 · ⭐ 合计 **1,499 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-23** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-24** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -71,7 +71,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.7 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.8 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 34.9 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.2 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.8 万 | 运维手册、速查表、命令行技巧合集 |
@@ -140,7 +140,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [facebook/react](https://github.com/facebook/react) | ⭐ 25.2 万 | 用于构建用户界面的 JavaScript 库 |
-| [twbs/bootstrap](https://github.com/twbs/bootstrap) | ⭐ 17.5 万 | 经典的响应式前端组件库 |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | ⭐ 17.6 万 | 经典的响应式前端组件库 |
 | [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 14.4 万 | 基于 React 的全栈 Web 框架 |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 13.1 万 | 可复制粘贴的高质量 React 组件集合 |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | ⭐ 11.2 万 | JavaScript 的超集，为大型应用带来类型安全 |
@@ -191,7 +191,7 @@
 | [grafana/grafana](https://github.com/grafana/grafana) | ⭐ 7.9 万 | 可观测性数据可视化平台 |
 | [moby/moby](https://github.com/moby/moby) | ⭐ 7.2 万 | Docker 引擎的开源核心 |
 | [ansible/ansible](https://github.com/ansible/ansible) | ⭐ 7.2 万 | 自动化配置管理与应用部署 |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 6.9 万 | 云原生监控与告警系统 |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 6.8 万 | 云原生监控与告警系统 |
 | [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 6.6 万 | 云原生反向代理与负载均衡器 |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 6.0 万 | 轻量级自托管 Git 服务 |
 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | ⭐ 5.1 万 | 基础设施即代码工具 |
@@ -239,7 +239,7 @@
 | [microsoft/vscode](https://github.com/microsoft/vscode) | ⭐ 19.5 万 | 最受欢迎的开源代码编辑器 |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ⭐ 19.2 万 | 管理 Zsh 配置的社区框架 |
 | [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 10.6 万 | 现代化的 Windows 终端 |
-| [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.5 万 | 现代化、可扩展的 Vim 编辑器 |
+| [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.4 万 | 现代化、可扩展的 Vim 编辑器 |
 | [junegunn/fzf](https://github.com/junegunn/fzf) | ⭐ 8.5 万 | 命令行模糊查找神器 |
 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | ⭐ 7.1 万 | 极速递归文本搜索工具 |
 | [git/git](https://github.com/git/git) | ⭐ 6.5 万 | Git 官方仓库 |
@@ -272,7 +272,7 @@
 | [outline/outline](https://github.com/outline/outline) | ⭐ 4.2 万 | 团队知识库与文档协作工具 |
 | [nextcloud/server](https://github.com/nextcloud/server) | ⭐ 3.8 万 | 开源自托管云盘与协作平台 |
 | [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | ⭐ 3.1 万 | 自托管书签与稍后读工具，支持 AI 自动标签 |
-| [navidrome/navidrome](https://github.com/navidrome/navidrome) | ⭐ 2.5 万 | 自托管音乐流媒体服务器 |
+| [navidrome/navidrome](https://github.com/navidrome/navidrome) | ⭐ 2.6 万 | 自托管音乐流媒体服务器 |
 
 [↑ 返回目录](#toc)
 
@@ -287,7 +287,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | ⭐ 8.4 万 | Web 安全测试 Payload 与绕过技巧大全 |
-| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | ⭐ 7.5 万 | 安全测试常用的字典与 Payload 合集 |
+| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | ⭐ 7.6 万 | 安全测试常用的字典与 Payload 合集 |
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | ⭐ 3.5 万 | OWASP 安全速查表合集 |
 | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | ⭐ 3.2 万 | 检测代码库中泄露密钥的工具 |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | ⭐ 3.0 万 | 扫描并验证泄露凭据的工具 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-23。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-24。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
