@@ -14,7 +14,7 @@
 
 📊 **124** 个宝藏项目 · ⭐ 合计 **1,499 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-24** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-25** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -51,7 +51,7 @@
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.1 万 | 免费学编程的完整互动课程平台 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 40.4 万 | 免费编程电子书大全，涵盖多种语言 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.1 万 | 系统设计入门与面试宝典 |
-| [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | ⭐ 37.4 万 | 覆盖前端、后端、DevOps 的开发者成长路线图 |
+| [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | ⭐ 37.5 万 | 覆盖前端、后端、DevOps 的开发者成长路线图 |
 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | ⭐ 36.6 万 | 自学计算机科学并准备技术面试的完整计划 |
 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 29.2 万 | 通过动手做项目来学习编程的教程合集 |
 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | ⭐ 22.7 万 | 用 Python 实现的经典算法与数据结构大全 |
@@ -72,11 +72,11 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.8 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 34.9 万 | 可在自己服务器上搭建的免费软件清单 |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.0 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.2 万 | Python 框架、库、工具大全 |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.8 万 | 运维手册、速查表、命令行技巧合集 |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.1 万 | Go 语言框架与工具精选 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.5 万 | 各知名品牌设计系统 DESIGN.md 合集 |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.9 万 | 运维手册、速查表、命令行技巧合集 |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.2 万 | Go 语言框架与工具精选 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.6 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.2 万 | macOS 精品软件与工具精选 |
 | [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | ⭐ 9.3 万 | 适合新手参与贡献的开源项目清单 |
 | [enaqx/awesome-react](https://github.com/enaqx/awesome-react) | ⭐ 7.6 万 | React 生态的库、工具与学习资源精选 |
@@ -120,7 +120,7 @@
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 18.9 万 | 自动完成任务的自主 AI Agent 先驱 |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 18.1 万 | 社区驱动的 AI 提示词分享平台 |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.0 万 | 最流行的开源大模型与深度学习库 |
-| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 16.5 万 | 经典的 Stable Diffusion Web 界面 |
+| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 16.6 万 | 经典的 Stable Diffusion Web 界面 |
 | [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 16.4 万 | 开源 LLM 应用开发与 Agent 平台 |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 16.2 万 | 功能丰富的自托管 AI 对话界面 |
 | [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) | ⭐ 15.3 万 | 节点式的 Stable Diffusion 图像生成界面 |
@@ -142,7 +142,7 @@
 | [facebook/react](https://github.com/facebook/react) | ⭐ 25.2 万 | 用于构建用户界面的 JavaScript 库 |
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | ⭐ 17.6 万 | 经典的响应式前端组件库 |
 | [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 14.4 万 | 基于 React 的全栈 Web 框架 |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 13.1 万 | 可复制粘贴的高质量 React 组件集合 |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 13.2 万 | 可复制粘贴的高质量 React 组件集合 |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | ⭐ 11.2 万 | JavaScript 的超集，为大型应用带来类型安全 |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | ⭐ 9.9 万 | 实用优先的 CSS 框架 |
 | [storybookjs/storybook](https://github.com/storybookjs/storybook) | ⭐ 9.2 万 | 组件驱动开发与 UI 文档工具 |
@@ -162,7 +162,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [golang/go](https://github.com/golang/go) | ⭐ 13.8 万 | Go 语言官方仓库 |
+| [golang/go](https://github.com/golang/go) | ⭐ 13.9 万 | Go 语言官方仓库 |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 12.2 万 | Rust 语言官方仓库 |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | ⭐ 10.6 万 | 高性能、易上手的 Python API 框架 |
 | [django/django](https://github.com/django/django) | ⭐ 9.0 万 | Python 全家桶式 Web 框架 |
@@ -239,7 +239,7 @@
 | [microsoft/vscode](https://github.com/microsoft/vscode) | ⭐ 19.5 万 | 最受欢迎的开源代码编辑器 |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ⭐ 19.2 万 | 管理 Zsh 配置的社区框架 |
 | [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 10.6 万 | 现代化的 Windows 终端 |
-| [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.4 万 | 现代化、可扩展的 Vim 编辑器 |
+| [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.5 万 | 现代化、可扩展的 Vim 编辑器 |
 | [junegunn/fzf](https://github.com/junegunn/fzf) | ⭐ 8.5 万 | 命令行模糊查找神器 |
 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | ⭐ 7.1 万 | 极速递归文本搜索工具 |
 | [git/git](https://github.com/git/git) | ⭐ 6.5 万 | Git 官方仓库 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-24。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-25。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
