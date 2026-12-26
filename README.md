@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-7c3aed?style=for-the-badge&logo=github)](https://hjh5461.github.io/open-source-gems/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/open-source-gems?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/open-source-gems/commits/main)
 
-📊 **124** 个宝藏项目 · ⭐ 合计 **1,499 万** 星 · 🗂️ **12** 个分类
+📊 **124** 个宝藏项目 · ⭐ 合计 **1,500 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-25** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-26** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -71,7 +71,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.8 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.9 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.0 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.2 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.9 万 | 运维手册、速查表、命令行技巧合集 |
@@ -98,7 +98,7 @@
 | --- | ---: | --- |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.6 万 | 免费公共 API 大全，找接口必备 |
 | [github/gitignore](https://github.com/github/gitignore) | ⭐ 17.7 万 | GitHub 官方的各语言 .gitignore 模板合集 |
-| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ⭐ 14.6 万 | 面向开发者的免费额度服务清单 |
+| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ⭐ 14.7 万 | 面向开发者的免费额度服务清单 |
 | [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | ⭐ 6.8 万 | 开发者常用的设计资源、UI 素材与工具合集 |
 | [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | ⭐ 1.5 万 | 免费图片、视频、字体与图标素材清单 |
 
@@ -115,10 +115,10 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 39.7 万 | 跨平台的个人 AI 助手 |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 21.5 万 | 带 AI 能力的工作流自动化平台 |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 21.6 万 | 带 AI 能力的工作流自动化平台 |
 | [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.1 万 | 一条命令在本地运行开源大模型 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 18.9 万 | 自动完成任务的自主 AI Agent 先驱 |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 18.1 万 | 社区驱动的 AI 提示词分享平台 |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 18.2 万 | 社区驱动的 AI 提示词分享平台 |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.0 万 | 最流行的开源大模型与深度学习库 |
 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 16.6 万 | 经典的 Stable Diffusion Web 界面 |
 | [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 16.4 万 | 开源 LLM 应用开发与 Agent 平台 |
@@ -271,7 +271,7 @@
 | [calcom/cal.com](https://github.com/calcom/cal.com) | ⭐ 5.1 万 | 开源日程预约平台 |
 | [outline/outline](https://github.com/outline/outline) | ⭐ 4.2 万 | 团队知识库与文档协作工具 |
 | [nextcloud/server](https://github.com/nextcloud/server) | ⭐ 3.8 万 | 开源自托管云盘与协作平台 |
-| [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | ⭐ 3.1 万 | 自托管书签与稍后读工具，支持 AI 自动标签 |
+| [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) | ⭐ 3.2 万 | 自托管书签与稍后读工具，支持 AI 自动标签 |
 | [navidrome/navidrome](https://github.com/navidrome/navidrome) | ⭐ 2.6 万 | 自托管音乐流媒体服务器 |
 
 [↑ 返回目录](#toc)
@@ -291,7 +291,7 @@
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | ⭐ 3.5 万 | OWASP 安全速查表合集 |
 | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | ⭐ 3.2 万 | 检测代码库中泄露密钥的工具 |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | ⭐ 3.0 万 | 扫描并验证泄露凭据的工具 |
-| [semgrep/semgrep](https://github.com/semgrep/semgrep) | ⭐ 1.8 万 | 轻量级静态代码分析工具 |
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | ⭐ 1.9 万 | 轻量级静态代码分析工具 |
 
 [↑ 返回目录](#toc)
 
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-25。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-26。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
