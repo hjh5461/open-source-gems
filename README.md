@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-7c3aed?style=for-the-badge&logo=github)](https://hjh5461.github.io/open-source-gems/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/open-source-gems?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/open-source-gems/commits/main)
 
-📊 **124** 个宝藏项目 · ⭐ 合计 **1,500 万** 星 · 🗂️ **12** 个分类
+📊 **124** 个宝藏项目 · ⭐ 合计 **1,501 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-26** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-27** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -50,7 +50,7 @@
 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.1 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.1 万 | 免费学编程的完整互动课程平台 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 40.4 万 | 免费编程电子书大全，涵盖多种语言 |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.1 万 | 系统设计入门与面试宝典 |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.2 万 | 系统设计入门与面试宝典 |
 | [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | ⭐ 37.5 万 | 覆盖前端、后端、DevOps 的开发者成长路线图 |
 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | ⭐ 36.6 万 | 自学计算机科学并准备技术面试的完整计划 |
 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 29.2 万 | 通过动手做项目来学习编程的教程合集 |
@@ -73,10 +73,10 @@
 | --- | ---: | --- |
 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.9 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.0 万 | 可在自己服务器上搭建的免费软件清单 |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.2 万 | Python 框架、库、工具大全 |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.3 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.9 万 | 运维手册、速查表、命令行技巧合集 |
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.2 万 | Go 语言框架与工具精选 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.6 万 | 各知名品牌设计系统 DESIGN.md 合集 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.7 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.2 万 | macOS 精品软件与工具精选 |
 | [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | ⭐ 9.3 万 | 适合新手参与贡献的开源项目清单 |
 | [enaqx/awesome-react](https://github.com/enaqx/awesome-react) | ⭐ 7.6 万 | React 生态的库、工具与学习资源精选 |
@@ -116,7 +116,7 @@
 | --- | ---: | --- |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 39.7 万 | 跨平台的个人 AI 助手 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 21.6 万 | 带 AI 能力的工作流自动化平台 |
-| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.1 万 | 一条命令在本地运行开源大模型 |
+| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.2 万 | 一条命令在本地运行开源大模型 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 18.9 万 | 自动完成任务的自主 AI Agent 先驱 |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 18.2 万 | 社区驱动的 AI 提示词分享平台 |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.0 万 | 最流行的开源大模型与深度学习库 |
@@ -148,7 +148,7 @@
 | [storybookjs/storybook](https://github.com/storybookjs/storybook) | ⭐ 9.2 万 | 组件驱动开发与 UI 文档工具 |
 | [vitejs/vite](https://github.com/vitejs/vite) | ⭐ 8.5 万 | 极速的下一代前端构建工具 |
 | [animate-css/animate.css](https://github.com/animate-css/animate.css) | ⭐ 8.3 万 | 开箱即用的经典 CSS 动画库 |
-| [vuejs/core](https://github.com/vuejs/core) | ⭐ 5.5 万 | 渐进式 JavaScript 框架 Vue 3 |
+| [vuejs/core](https://github.com/vuejs/core) | ⭐ 5.6 万 | 渐进式 JavaScript 框架 Vue 3 |
 
 [↑ 返回目录](#toc)
 
@@ -189,13 +189,13 @@
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | ⭐ 12.8 万 | 容器编排事实标准 |
 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 8.0 万 | 自动 HTTPS 的现代 Web 服务器 |
 | [grafana/grafana](https://github.com/grafana/grafana) | ⭐ 7.9 万 | 可观测性数据可视化平台 |
-| [moby/moby](https://github.com/moby/moby) | ⭐ 7.2 万 | Docker 引擎的开源核心 |
+| [moby/moby](https://github.com/moby/moby) | ⭐ 7.3 万 | Docker 引擎的开源核心 |
 | [ansible/ansible](https://github.com/ansible/ansible) | ⭐ 7.2 万 | 自动化配置管理与应用部署 |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 6.8 万 | 云原生监控与告警系统 |
 | [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 6.6 万 | 云原生反向代理与负载均衡器 |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 6.0 万 | 轻量级自托管 Git 服务 |
 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | ⭐ 5.1 万 | 基础设施即代码工具 |
-| [docker/compose](https://github.com/docker/compose) | ⭐ 3.9 万 | 用 YAML 定义和运行多容器应用 |
+| [docker/compose](https://github.com/docker/compose) | ⭐ 4.0 万 | 用 YAML 定义和运行多容器应用 |
 | [portainer/portainer](https://github.com/portainer/portainer) | ⭐ 3.9 万 | 可视化管理 Docker 与 Kubernetes |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | ⭐ 2.7 万 | 老牌持续集成与交付服务器 |
 
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-26。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-27。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
