@@ -14,7 +14,7 @@
 
 📊 **124** 个宝藏项目 · ⭐ 合计 **1,501 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-27** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-28** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -47,7 +47,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.1 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.2 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.1 万 | 免费学编程的完整互动课程平台 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 40.4 万 | 免费编程电子书大全，涵盖多种语言 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.2 万 | 系统设计入门与面试宝典 |
@@ -71,10 +71,10 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 55.9 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.0 万 | 可在自己服务器上搭建的免费软件清单 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 56.0 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.1 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.3 万 | Python 框架、库、工具大全 |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 26.9 万 | 运维手册、速查表、命令行技巧合集 |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 27.0 万 | 运维手册、速查表、命令行技巧合集 |
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.2 万 | Go 语言框架与工具精选 |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.7 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.2 万 | macOS 精品软件与工具精选 |
@@ -96,7 +96,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.6 万 | 免费公共 API 大全，找接口必备 |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.7 万 | 免费公共 API 大全，找接口必备 |
 | [github/gitignore](https://github.com/github/gitignore) | ⭐ 17.7 万 | GitHub 官方的各语言 .gitignore 模板合集 |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ⭐ 14.7 万 | 面向开发者的免费额度服务清单 |
 | [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | ⭐ 6.8 万 | 开发者常用的设计资源、UI 素材与工具合集 |
@@ -169,7 +169,7 @@
 | [gin-gonic/gin](https://github.com/gin-gonic/gin) | ⭐ 9.0 万 | 高性能 Go Web 框架 |
 | [laravel/laravel](https://github.com/laravel/laravel) | ⭐ 8.6 万 | PHP 生态最受欢迎的 Web 框架 |
 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | ⭐ 8.2 万 | Java 生态最流行的企业级开发框架 |
-| [nestjs/nest](https://github.com/nestjs/nest) | ⭐ 7.7 万 | 渐进式 Node.js 服务端框架 |
+| [nestjs/nest](https://github.com/nestjs/nest) | ⭐ 7.8 万 | 渐进式 Node.js 服务端框架 |
 | [expressjs/express](https://github.com/expressjs/express) | ⭐ 7.0 万 | 经典的 Node.js Web 框架 |
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | ⭐ 3.4 万 | Rust 异步运行时 |
 | [microsoft/dotnet](https://github.com/microsoft/dotnet) | ⭐ 1.5 万 | .NET 平台官方仓库 |
@@ -187,7 +187,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | ⭐ 12.8 万 | 容器编排事实标准 |
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 8.0 万 | 自动 HTTPS 的现代 Web 服务器 |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 8.1 万 | 自动 HTTPS 的现代 Web 服务器 |
 | [grafana/grafana](https://github.com/grafana/grafana) | ⭐ 7.9 万 | 可观测性数据可视化平台 |
 | [moby/moby](https://github.com/moby/moby) | ⭐ 7.3 万 | Docker 引擎的开源核心 |
 | [ansible/ansible](https://github.com/ansible/ansible) | ⭐ 7.2 万 | 自动化配置管理与应用部署 |
@@ -261,13 +261,13 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.4 万 | 自托管的照片与视频管理服务 |
-| [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 11.6 万 | 开源的 Firebase 替代方案 |
+| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.5 万 | 自托管的照片与视频管理服务 |
+| [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 11.7 万 | 开源的 Firebase 替代方案 |
 | [home-assistant/core](https://github.com/home-assistant/core) | ⭐ 9.3 万 | 开源智能家居自动化平台 |
 | [usememos/memos](https://github.com/usememos/memos) | ⭐ 6.5 万 | 轻量级自托管笔记服务 |
 | [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | ⭐ 6.2 万 | 单文件 Go 后端，含数据库与实时 API |
 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | ⭐ 6.1 万 | 自由开源的媒体服务器 |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | ⭐ 5.9 万 | 开源后端即服务平台 |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | ⭐ 6.0 万 | 开源后端即服务平台 |
 | [calcom/cal.com](https://github.com/calcom/cal.com) | ⭐ 5.1 万 | 开源日程预约平台 |
 | [outline/outline](https://github.com/outline/outline) | ⭐ 4.2 万 | 团队知识库与文档协作工具 |
 | [nextcloud/server](https://github.com/nextcloud/server) | ⭐ 3.8 万 | 开源自托管云盘与协作平台 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-27。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-28。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
