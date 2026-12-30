@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-7c3aed?style=for-the-badge&logo=github)](https://hjh5461.github.io/open-source-gems/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/open-source-gems?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/open-source-gems/commits/main)
 
-📊 **124** 个宝藏项目 · ⭐ 合计 **1,502 万** 星 · 🗂️ **12** 个分类
+📊 **124** 个宝藏项目 · ⭐ 合计 **1,503 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-29** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-30** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -71,12 +71,12 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 56.0 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 56.1 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.1 万 | 可在自己服务器上搭建的免费软件清单 |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.3 万 | Python 框架、库、工具大全 |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.4 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 27.0 万 | 运维手册、速查表、命令行技巧合集 |
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.3 万 | Go 语言框架与工具精选 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.8 万 | 各知名品牌设计系统 DESIGN.md 合集 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 14.9 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.2 万 | macOS 精品软件与工具精选 |
 | [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | ⭐ 9.3 万 | 适合新手参与贡献的开源项目清单 |
 | [enaqx/awesome-react](https://github.com/enaqx/awesome-react) | ⭐ 7.6 万 | React 生态的库、工具与学习资源精选 |
@@ -119,7 +119,7 @@
 | [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 19.2 万 | 一条命令在本地运行开源大模型 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 18.9 万 | 自动完成任务的自主 AI Agent 先驱 |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 18.2 万 | 社区驱动的 AI 提示词分享平台 |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.0 万 | 最流行的开源大模型与深度学习库 |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 17.1 万 | 最流行的开源大模型与深度学习库 |
 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 16.6 万 | 经典的 Stable Diffusion Web 界面 |
 | [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 16.4 万 | 开源 LLM 应用开发与 Agent 平台 |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 16.2 万 | 功能丰富的自托管 AI 对话界面 |
@@ -163,7 +163,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [golang/go](https://github.com/golang/go) | ⭐ 13.9 万 | Go 语言官方仓库 |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 12.2 万 | Rust 语言官方仓库 |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 12.3 万 | Rust 语言官方仓库 |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | ⭐ 10.6 万 | 高性能、易上手的 Python API 框架 |
 | [django/django](https://github.com/django/django) | ⭐ 9.0 万 | Python 全家桶式 Web 框架 |
 | [gin-gonic/gin](https://github.com/gin-gonic/gin) | ⭐ 9.0 万 | 高性能 Go Web 框架 |
@@ -222,7 +222,7 @@
 | [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | ⭐ 3.3 万 | 分布式 SQL 数据库 |
 | [mongodb/mongo](https://github.com/mongodb/mongo) | ⭐ 2.9 万 | 文档型 NoSQL 数据库 |
 | [postgres/postgres](https://github.com/postgres/postgres) | ⭐ 2.3 万 | 功能强大的开源关系型数据库 PostgreSQL |
-| [sqlite/sqlite](https://github.com/sqlite/sqlite) | ⭐ 1.1 万 | 世界上最轻量的嵌入式数据库 |
+| [sqlite/sqlite](https://github.com/sqlite/sqlite) | ⭐ 1.2 万 | 世界上最轻量的嵌入式数据库 |
 
 [↑ 返回目录](#toc)
 
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-29。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-30。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
