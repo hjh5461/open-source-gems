@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-7c3aed?style=for-the-badge&logo=github)](https://hjh5461.github.io/open-source-gems/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/open-source-gems?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/open-source-gems/commits/main)
 
-📊 **124** 个宝藏项目 · ⭐ 合计 **1,503 万** 星 · 🗂️ **12** 个分类
+📊 **124** 个宝藏项目 · ⭐ 合计 **1,504 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-31** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2027-01-01** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -47,7 +47,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.2 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.3 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.1 万 | 免费学编程的完整互动课程平台 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 40.5 万 | 免费编程电子书大全，涵盖多种语言 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.2 万 | 系统设计入门与面试宝典 |
@@ -74,7 +74,7 @@
 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 56.2 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.2 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.4 万 | Python 框架、库、工具大全 |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 27.0 万 | 运维手册、速查表、命令行技巧合集 |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 27.1 万 | 运维手册、速查表、命令行技巧合集 |
 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 20.3 万 | Go 语言框架与工具精选 |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 15.0 万 | 各知名品牌设计系统 DESIGN.md 合集 |
 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 12.2 万 | macOS 精品软件与工具精选 |
@@ -96,8 +96,8 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.7 万 | 免费公共 API 大全，找接口必备 |
-| [github/gitignore](https://github.com/github/gitignore) | ⭐ 17.7 万 | GitHub 官方的各语言 .gitignore 模板合集 |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 50.8 万 | 免费公共 API 大全，找接口必备 |
+| [github/gitignore](https://github.com/github/gitignore) | ⭐ 17.8 万 | GitHub 官方的各语言 .gitignore 模板合集 |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ⭐ 14.7 万 | 面向开发者的免费额度服务清单 |
 | [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) | ⭐ 6.8 万 | 开发者常用的设计资源、UI 素材与工具合集 |
 | [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | ⭐ 1.5 万 | 免费图片、视频、字体与图标素材清单 |
@@ -165,7 +165,7 @@
 | [golang/go](https://github.com/golang/go) | ⭐ 13.9 万 | Go 语言官方仓库 |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 12.3 万 | Rust 语言官方仓库 |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | ⭐ 10.6 万 | 高性能、易上手的 Python API 框架 |
-| [django/django](https://github.com/django/django) | ⭐ 9.0 万 | Python 全家桶式 Web 框架 |
+| [django/django](https://github.com/django/django) | ⭐ 9.1 万 | Python 全家桶式 Web 框架 |
 | [gin-gonic/gin](https://github.com/gin-gonic/gin) | ⭐ 9.0 万 | 高性能 Go Web 框架 |
 | [laravel/laravel](https://github.com/laravel/laravel) | ⭐ 8.6 万 | PHP 生态最受欢迎的 Web 框架 |
 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | ⭐ 8.2 万 | Java 生态最流行的企业级开发框架 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-31。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2027-01-01。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
