@@ -14,7 +14,7 @@
 
 📊 **124** 个宝藏项目 · ⭐ 合计 **1,504 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2027-01-01** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2027-01-02** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -50,7 +50,7 @@
 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 57.3 万 | 从零手写数据库、Git、编译器，彻底搞懂技术原理 |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 46.1 万 | 免费学编程的完整互动课程平台 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 40.5 万 | 免费编程电子书大全，涵盖多种语言 |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.2 万 | 系统设计入门与面试宝典 |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 38.3 万 | 系统设计入门与面试宝典 |
 | [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | ⭐ 37.5 万 | 覆盖前端、后端、DevOps 的开发者成长路线图 |
 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | ⭐ 36.6 万 | 自学计算机科学并准备技术面试的完整计划 |
 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 29.3 万 | 通过动手做项目来学习编程的教程合集 |
@@ -71,7 +71,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 56.2 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 56.3 万 | 所有 awesome 清单的总目录，人称「清单之母」 |
 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 35.2 万 | 可在自己服务器上搭建的免费软件清单 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 34.4 万 | Python 框架、库、工具大全 |
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 27.1 万 | 运维手册、速查表、命令行技巧合集 |
@@ -241,7 +241,7 @@
 | [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 10.6 万 | 现代化的 Windows 终端 |
 | [neovim/neovim](https://github.com/neovim/neovim) | ⭐ 10.5 万 | 现代化、可扩展的 Vim 编辑器 |
 | [junegunn/fzf](https://github.com/junegunn/fzf) | ⭐ 8.5 万 | 命令行模糊查找神器 |
-| [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | ⭐ 7.1 万 | 极速递归文本搜索工具 |
+| [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | ⭐ 7.2 万 | 极速递归文本搜索工具 |
 | [git/git](https://github.com/git/git) | ⭐ 6.5 万 | Git 官方仓库 |
 | [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 6.2 万 | 带语法高亮和 Git 集成的 cat 替代品 |
 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | ⭐ 5.2 万 | 开源的白板绘图工具 |
@@ -263,7 +263,7 @@
 | --- | ---: | --- |
 | [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 12.5 万 | 自托管的照片与视频管理服务 |
 | [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 11.7 万 | 开源的 Firebase 替代方案 |
-| [home-assistant/core](https://github.com/home-assistant/core) | ⭐ 9.3 万 | 开源智能家居自动化平台 |
+| [home-assistant/core](https://github.com/home-assistant/core) | ⭐ 9.4 万 | 开源智能家居自动化平台 |
 | [usememos/memos](https://github.com/usememos/memos) | ⭐ 6.5 万 | 轻量级自托管笔记服务 |
 | [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | ⭐ 6.2 万 | 单文件 Go 后端，含数据库与实时 API |
 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | ⭐ 6.1 万 | 自由开源的媒体服务器 |
@@ -333,4 +333,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2027-01-01。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2027-01-02。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
